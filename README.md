@@ -1,5 +1,7 @@
 # extracto-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-massanaroger-extracto-mcp-86988083/badge.svg)](https://www.tensorblock.co/mcp/servers/github-massanaroger-extracto-mcp-86988083)
+
 [Model Context Protocol](https://modelcontextprotocol.io) server for [Extracto](https://getextracto.dev). It gives Claude, Cursor, Claude Code, and any MCP client the ability to turn a URL plus a schema into validated, typed JSON — no prompt engineering, no HTML parsing, and no hallucinated fields (missing data comes back as `null`).
 
 ## Quick start
